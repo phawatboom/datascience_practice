@@ -1,0 +1,49 @@
+customer_id,city,segment
+C001, Bangkok ,returning
+C002,CHIANG MAI,returning
+C003,phuket,new
+C004,,returning
+C005, Bangkok ,returning
+C006,CHIANG MAI,new
+C007,phuket,returning
+C008,,returning
+C009, Bangkok ,new
+C010,CHIANG MAI,returning
+C011,phuket,returning
+C012,,new
+C013, Bangkok ,returning
+C014,CHIANG MAI,returning
+C015,phuket,new
+C016,,returning
+C017, Bangkok ,returning
+C018,CHIANG MAI,new
+C019,phuket,returning
+C020,,returning
+C021, Bangkok ,new
+C022,CHIANG MAI,returning
+C023,phuket,returning
+C024,,new
+C025, Bangkok ,returning
+C026,CHIANG MAI,returning
+C027,phuket,new
+C028,,returning
+C029, Bangkok ,returning
+C030,CHIANG MAI,new
+C031,phuket,returning
+C032,,returning
+C033, Bangkok ,new
+C034,CHIANG MAI,returning
+C035,phuket,returning
+C036,,new
+C037, Bangkok ,returning
+C038,CHIANG MAI,returning
+C039,phuket,new
+C040,,returning
+C041, Bangkok ,returning
+C042,CHIANG MAI,new
+C043,phuket,returning
+C044,,returning
+C045, Bangkok ,new
+C046,CHIANG MAI,returning
+C047,phuket,returning
+C048,,new

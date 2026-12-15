@@ -1,0 +1,247 @@
+order_id,customer_id,order_date,category,status,quantity,unit_price,discount_pct
+O0049,C032,2026-11-22,home,cancelled,2,2000,0
+O0218,C012,2026-11-21,home, COMPLETED ,3,500,
+O0102,C031,2026-10-03,electronics,cancelled,2,1000,
+O0039,C011,2026-10-18,home,completed,2,2000,
+O0087,C020,2026-10-16,home,cancelled,2,2000,0
+O0104,C004,2026-11-09,clothing,completed,4,4000,0
+O0079,C044,2026-11-06,electronics,cancelled,4,2000,
+O0200,C007,2026-10-30,home,cancelled,3,2000,0.1
+O0081,C044,2026-10-05,home,cancelled,5,2000,
+O0096,C016,2026-11-19,electronics,completed,2,500,0.1
+O0176,C035,2026-11-27,clothing, COMPLETED ,1,500,0.2
+O0065,C033,2026-10-01,clothing,completed,5,250,0
+O0137,C048,2026-11-02,clothing,completed,5,500,0.1
+O0139,C008,2026-11-09,electronics,completed,1,250,0.2
+O0029,C021,2026-10-11,home, RETURNED ,5,4000,0.2
+O0237,C037,2026-10-30,home,returned,1,4000,0
+O0038,C002,2026-10-31,home,completed,3,1000,0
+O0088,C004,2026-11-11,clothing,completed,2,2000,0.1
+O0159,C035,2026-11-10,home,completed,5,1000,0.2
+O0055,C034,2026-11-10,clothing,cancelled,1,500,
+O0210,C040,2026-10-01, CLOTHING ,cancelled,3,500,0.2
+O0001,C008,2026-11-16, HOME , COMPLETED ,bad,2000,
+O0217,C035,2026-10-14,clothing,completed,2,2000,0
+O0072,C043,2026-11-12,home,completed,1,4000,0.1
+O0193,C027,2026-10-06,home,completed,4,250,0.1
+O0158,C013,2026-10-23,clothing,completed,5,2000,
+O0192,C048,2026-11-08,clothing,completed,3,2000,0
+O0012,C015,2026-11-26, CLOTHING ,completed,5,500,0.1
+O0076,C035,2026-10-27,home,completed,5,500,0
+O0168,C017,2026-10-20,clothing,cancelled,1,4000,0.1
+O0078,C022,2026-10-29, HOME , RETURNED ,2,2000,0.2
+O0101,C045,2026-10-03,electronics,returned,4,2000,
+O0126,C020,2026-10-31,clothing,completed,1,4000,
+O0240,C002,2026-10-18,home,cancelled,3,2000,0
+O0082,C014,2026-10-10,home,completed,2,1000,
+O0155,C035,2026-10-07, CLOTHING , COMPLETED ,2,250,
+O0099,C011,2026-10-06,home, CANCELLED ,1,2000,0
+O0154,C001,2026-10-16,clothing,completed,3,2000,0.2
+O0010,C999,2026-10-26,clothing,completed,3,4000,
+O0148,C002,2026-10-07,home, COMPLETED ,3,2000,0.1
+O0181,C006,2026-10-05,clothing,completed,2,1000,
+O0129,C025,2026-11-30,clothing,cancelled,5,1000,0.2
+O0234,C019,2026-10-27,clothing,returned,2,2000,0.1
+O0094,C036,2026-10-09,electronics,completed,2,250,
+O0125,C013,2026-10-13,home,completed,3,2000,0.2
+O0149,C028,2026-10-09,electronics,completed,2,4000,0.2
+O0188,C023,2026-11-23, HOME ,cancelled,2,500,0.2
+O0182,C040,2026-11-19,electronics,completed,2,2000,0
+O0221,C047,2026-11-21, HOME ,returned,4,500,0.2
+O0163,C020,2026-10-24,home,completed,1,1000,
+O0020,C043,2026-10-26,home,returned,2,2000,
+O0212,C038,2026-10-08,clothing,cancelled,5,4000,0
+O0195,C019,2026-10-22,clothing,completed,1,500,0
+O0095,C045,2026-11-19,clothing,cancelled,4,2000,0
+O0238,C029,2026-11-18,clothing,returned,3,250,0
+O0014,C024,2026-10-21,electronics,completed,5,2000,
+O0169,C046,2026-11-27,home, COMPLETED ,4,500,
+O0235,C025,2026-10-20,clothing,returned,2,250,0.2
+O0052,C010,2026-11-30,clothing,completed,3,2000,0.2
+O0113,C015,2026-10-25,electronics, CANCELLED ,3,4000,0
+O0121,C023,2026-10-27,electronics,cancelled,2,250,0.2
+O0141,C044,2026-10-13,electronics, RETURNED ,4,1000,
+O0085,C045,2026-11-24,electronics, COMPLETED ,1,4000,0.1
+O0035,C040,2026-11-27,clothing,returned,2,4000,
+O0070,C028,2026-10-27,electronics,completed,1,1000,
+O0005,C006,not-a-date,electronics,completed,5,500,0.1
+O0145,C012,2026-11-19,electronics,cancelled,5,500,0.2
+O0201,C019,2026-10-17,electronics,completed,2,2000,0.2
+O0017,C009,2026-10-21,home,cancelled,1,4000,0
+O0165,C001,2026-10-06,home,completed,4,4000,0.1
+O0152,C003,2026-10-19,home,completed,4,500,0.2
+O0004,C008,2026-10-15,clothing,cancelled,4,-100,0.2
+O0121,C023,2026-10-27,electronics,cancelled,2,250,0.2
+O0131,C011,2026-10-01,electronics,returned,1,250,
+O0203,C034,2026-10-24,home,completed,1,1000,0.2
+O0199,C012,2026-10-16, ELECTRONICS ,returned,3,2000,0.2
+O0206,C015,2026-10-14,electronics,completed,4,500,
+O0098,C047,2026-11-01,electronics,completed,3,1000,0.1
+O0189,C014,2026-11-12,clothing,completed,1,2000,
+O0115,C040,2026-10-07,electronics,cancelled,2,500,0.2
+O0047,C010,2026-11-26,clothing,completed,3,500,0
+O0127,C027,2026-11-23,clothing, COMPLETED ,4,4000,0.2
+O0074,C022,2026-11-11,home,completed,4,2000,0.1
+O0179,C013,2026-11-02,home,completed,4,250,
+O0021,C001,2026-10-05,clothing,returned,4,500,
+O0068,C011,2026-11-11,clothing,completed,5,250,0.2
+O0153,C043,2026-10-16,clothing,cancelled,3,500,0.1
+O0109,C016,2026-11-21,clothing,returned,2,4000,0.1
+O0117,C035,2026-11-06,electronics,completed,4,4000,
+O0089,C025,2026-11-23, CLOTHING ,cancelled,1,2000,0.1
+O0184,C027,2026-11-11,clothing,returned,5,2000,0.1
+O0236,C038,2026-11-05,clothing,completed,4,4000,0.1
+O0059,C039,2026-11-12,electronics,completed,4,250,
+O0123,C035,2026-10-15,electronics,completed,4,1000,0.2
+O0194,C001,2026-11-17,electronics,completed,3,250,0.2
+O0233,C005,2026-10-05,electronics,completed,1,4000,
+O0119,C028,2026-11-03,electronics,completed,5,2000,
+O0081,C044,2026-10-05,home,cancelled,5,2000,
+O0209,C032,2026-10-13,electronics,completed,1,1000,0.2
+O0143,C039,2026-10-31,home,cancelled,2,1000,0.2
+O0138,C007,2026-10-02,home,completed,4,2000,0.1
+O0156,C011,2026-10-16,home,completed,4,4000,0.2
+O0103,C001,2026-11-06,home,completed,5,4000,0
+O0043,C027,2026-11-22,clothing, COMPLETED ,1,2000,
+O0191,C007,2026-11-07,home,completed,4,500,
+O0160,C028,2026-10-31,clothing,cancelled,3,1000,0
+O0019,C019,2026-10-23,electronics,cancelled,3,500,0
+O0091,C025,2026-11-17,home,completed,3,4000,0
+O0198,C038,2026-10-05,clothing,returned,4,250,0.1
+O0177,C018,2026-10-11, HOME ,returned,2,1000,
+O0086,C032,2026-10-26,home,returned,1,1000,0.1
+O0239,C016,2026-10-22,home, RETURNED ,5,2000,
+O0071,C043,2026-10-12,electronics, CANCELLED ,2,2000,0
+O0054,C044,2026-11-05,clothing,completed,5,250,0.2
+O0140,C037,2026-11-10,electronics,completed,5,2000,0
+O0097,C032,2026-10-27,electronics,completed,3,2000,
+O0002,C036,2026-11-25,home,completed,0,1000,0
+O0157,C043,2026-11-22,electronics,completed,1,250,0
+O0093,C033,2026-11-22,electronics,cancelled,4,1000,
+O0101,C045,2026-10-03,electronics,returned,4,2000,
+O0077,C016,2026-10-30,electronics,cancelled,5,4000,
+O0083,C001,2026-11-24,clothing,cancelled,2,500,0.1
+O0215,C001,2026-10-16,home,completed,1,4000,0.2
+O0196,C012,2026-11-03,home,completed,4,4000,0.2
+O0030,C044,2026-10-07,home,completed,4,500,0.1
+O0110,C009,2026-10-21,electronics,cancelled,2,4000,0.2
+O0150,C040,2026-10-24,home,completed,5,250,
+O0106,C043,2026-11-05,home, RETURNED ,5,250,0.1
+O0006,C002,2026-11-31,home,completed,4,2000,0.2
+O0171,C035,2026-11-27,electronics,completed,1,250,0.1
+O0172,C020,2026-10-02,home,completed,3,1000,
+O0080,C016,2026-10-12,electronics,completed,4,250,0.2
+O0061,C021,2026-10-11,electronics,completed,4,4000,0.2
+O0114,C004,2026-11-11,home,completed,3,500,0.1
+O0161,C004,2026-10-17,home,cancelled,4,2000,0.1
+O0056,C046,2026-10-23, CLOTHING ,completed,3,2000,0
+O0170,C033,2026-11-29,clothing,completed,4,4000,
+O0116,C006,2026-11-22,electronics,completed,4,1000,0
+O0166,C029,2026-10-08, HOME ,returned,5,1000,0
+O0175,C011,2026-10-19,home,completed,5,250,0
+O0024,C026,2026-11-08,clothing,returned,5,2000,
+O0067,C025,2026-11-15, ELECTRONICS ,completed,5,250,0.1
+O0162,C032,2026-11-18,clothing, COMPLETED ,1,4000,0.1
+O0107,C030,2026-11-01,clothing,returned,3,500,0.1
+O0053,C026,2026-10-09,clothing,cancelled,1,500,0.1
+O0041,C011,2026-11-21,clothing,completed,1,1000,0.1
+O0133,C024,2026-10-23, HOME ,completed,3,1000,0
+O0128,C031,2026-10-19,electronics,returned,3,1000,0.1
+O0232,C002,2026-11-04, CLOTHING , COMPLETED ,2,250,0.1
+O0147,C026,2026-11-11,clothing,completed,1,1000,0.1
+O0228,C029,2026-11-17,clothing,returned,4,250,0.2
+O0025,C025,2026-10-10,electronics,completed,2,500,
+O0015,C004,2026-11-28,home, COMPLETED ,4,2000,0.1
+O0063,C019,2026-11-27,electronics,completed,3,2000,0
+O0036,C031,2026-10-27,clothing, RETURNED ,3,500,0.2
+O0044,C034,2026-10-17,electronics,completed,5,1000,0.1
+O0066,C016,2026-10-05,electronics,returned,3,250,0.2
+O0190,C011,2026-11-12,electronics, COMPLETED ,4,1000,0.2
+O0046,C038,2026-11-15,clothing,cancelled,1,500,0.1
+O0224,C001,2026-11-25,clothing,completed,1,2000,0.2
+O0187,C022,2026-11-17,clothing,completed,1,500,0
+O0048,C019,2026-11-11,home,returned,5,4000,0
+O0034,C021,2026-10-09, ELECTRONICS ,completed,5,1000,0.2
+O0060,C039,2026-10-11,electronics,returned,1,1000,0.2
+O0100,C016,2026-10-22, CLOTHING ,returned,3,500,0.2
+O0214,C020,2026-10-30,clothing,completed,4,4000,0.2
+O0075,C027,2026-10-25,clothing,returned,4,500,0.1
+O0226,C001,2026-10-15,home,completed,3,4000,0.2
+O0120,C024,2026-11-12,electronics, COMPLETED ,3,250,
+O0090,C004,2026-10-20,home,completed,3,250,
+O0108,C042,2026-11-18,home,returned,3,500,0.1
+O0026,C029,2026-11-10,electronics,completed,3,1000,0.1
+O0146,C046,2026-11-13,electronics,completed,1,2000,
+O0013,C035,2026-11-07,home,cancelled,5,2000,
+O0022,C044,2026-10-22,electronics, RETURNED ,1,500,0
+O0105,C042,2026-11-19,electronics,returned,1,500,0.2
+O0136,C044,2026-10-11,home,completed,1,4000,0
+O0207,C027,2026-11-02,electronics,completed,3,250,
+O0204,C020,2026-10-02,electronics, COMPLETED ,4,2000,0.1
+O0164,C031,2026-11-16,home,cancelled,1,4000,0
+O0197,C016,2026-10-18,electronics, RETURNED ,3,4000,0.1
+O0037,C011,2026-11-17,home,completed,2,250,0
+O0016,C026,2026-11-01,electronics,returned,1,1000,0.2
+O0118,C020,2026-10-08,clothing,completed,3,500,0
+O0021,C001,2026-10-05,clothing,returned,4,500,
+O0073,C024,2026-11-07,home,completed,1,500,0.2
+O0216,C044,2026-11-10,clothing,completed,5,500,
+O0202,C005,2026-11-09,electronics,cancelled,2,250,0
+O0211,C018,2026-11-11,electronics, COMPLETED ,2,1000,0.1
+O0111,C014,2026-11-05, CLOTHING ,returned,5,4000,0
+O0219,C021,2026-11-09,clothing,completed,5,2000,0
+O0229,C003,2026-10-03,electronics,returned,4,2000,0.1
+O0092,C027,2026-10-02,clothing, COMPLETED ,1,4000,
+O0027,C038,2026-10-18,electronics,completed,1,4000,
+O0225,C010,2026-11-15,electronics, COMPLETED ,2,4000,
+O0124,C034,2026-11-04,electronics,completed,5,500,0
+O0205,C037,2026-11-29,clothing,completed,2,4000,0.2
+O0180,C024,2026-11-20,clothing,completed,5,1000,0.2
+O0009,C999,2026-10-06,electronics,completed,5,1000,0
+O0208,C034,2026-11-16,electronics,cancelled,1,250,0.2
+O0061,C021,2026-10-11,electronics,completed,4,4000,0.2
+O0050,C017,2026-10-14,electronics, COMPLETED ,4,2000,0.1
+O0051,C021,2026-10-23,home,cancelled,4,500,0.1
+O0084,C031,2026-11-22,clothing,completed,5,2000,0.2
+O0028,C015,2026-11-30,home,returned,3,4000,0.2
+O0057,C008,2026-11-14,clothing, COMPLETED ,2,250,0
+O0142,C004,2026-10-16,electronics,completed,1,1000,0
+O0122,C032,2026-10-17, CLOTHING ,completed,2,1000,0
+O0183,C009,2026-10-30,electronics, COMPLETED ,2,500,
+O0045,C044,2026-11-19, ELECTRONICS ,returned,1,250,0.1
+O0003,C032,2026-10-13,clothing,cancelled,3,unknown,0
+O0222,C031,2026-10-31,home,completed,3,500,0.2
+O0134,C001,2026-10-26,electronics, CANCELLED ,5,250,0.2
+O0062,C018,2026-10-04,clothing,completed,2,2000,0.2
+O0033,C001,2026-10-31,home,completed,3,1000,0
+O0178,C038,2026-10-31,clothing,completed,1,2000,0
+O0231,C014,2026-11-10,electronics,cancelled,3,4000,0.1
+O0031,C012,2026-11-21,home,returned,5,1000,0
+O0186,C003,2026-10-12,home,cancelled,5,1000,0
+O0230,C004,2026-10-28,clothing,completed,1,1000,0
+O0223,C048,2026-10-12,clothing,completed,3,250,
+O0167,C029,2026-11-09,home,returned,5,1000,0
+O0220,C041,2026-10-26,clothing,cancelled,4,1000,0
+O0007,C041,2026-11-24,home,completed,2,4000,1.2
+O0064,C026,2026-10-25,clothing, COMPLETED ,1,1000,0.1
+O0132,C039,2026-11-04,electronics,returned,5,250,0.2
+O0227,C029,2026-11-03,home,completed,3,2000,0
+O0011,C036,2026-11-27,clothing,completed,3,500,0
+O0185,C004,2026-11-28,electronics,returned,4,2000,0
+O0042,C013,2026-10-16,clothing,cancelled,4,1000,
+O0018,C010,2026-11-04,electronics,cancelled,1,250,0
+O0130,C020,2026-10-25,home,completed,5,250,0
+O0008,C024,2026-11-30,home, COMPLETED ,1,500,-0.1
+O0173,C022,2026-10-15,electronics,cancelled,5,1000,
+O0213,C019,2026-10-28,home,completed,1,2000,0.1
+O0040,C038,2026-10-22,electronics,completed,4,1000,0
+O0069,C008,2026-10-12,clothing,completed,3,250,0.2
+O0032,C018,2026-10-14,clothing,returned,4,250,0.1
+O0023,C034,2026-11-13, ELECTRONICS ,returned,1,2000,
+O0174,C023,2026-10-26,clothing,returned,4,1000,
+O0058,C028,2026-11-02,home,completed,4,250,
+O0151,C025,2026-11-10,electronics,completed,3,500,
+O0135,C022,2026-11-27,clothing,cancelled,3,500,0.1
+O0144,C020,2026-10-25, CLOTHING ,completed,2,4000,0.1
+O0041,C011,2026-11-21,clothing,completed,1,1000,0.1
+O0112,C017,2026-10-30,home,completed,5,250,0
